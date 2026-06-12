@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "556840013611",
+    "project_id": "unity-student",
+    "storage_bucket": "unity-student.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556840013611:android:4fde1b8c949ce3dd84bf6e",
+        "android_client_info": {
+          "package_name": "com.unitystudent.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHoMup5CvM8pnY8OYjIFRRKrr0cgsOH48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
